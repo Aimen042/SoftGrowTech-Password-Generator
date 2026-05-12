@@ -27,4 +27,4 @@ JavaScript ES6+
 Clipboard API for copy functionality
 
 ## 📸 Preview
-<img width="1031" height="486" alt="image" src="https://github.com/user-attachments/assets/4f0c1c35-d12e-4b43-887d-afa1c35674b3" />
+![Preview](src/Image.png)
